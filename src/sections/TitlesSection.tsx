@@ -13,7 +13,6 @@ type CardData = {
 function TitleCard({
   card,
   index,
-  totalCards,
   liveLabel,
   progress,
   range,
@@ -21,7 +20,6 @@ function TitleCard({
 }: {
   card: CardData;
   index: number;
-  totalCards: number;
   liveLabel: string;
   progress: ReturnType<typeof useScroll>['scrollYProgress'];
   range: [number, number];
@@ -121,7 +119,6 @@ export default function TitlesSection({ lang }: { lang: Lang }) {
             key={card.num}
             card={card}
             index={index}
-            totalCards={totalCards}
             liveLabel={t.liveTitle}
             progress={scrollYProgress}
             range={[start, 1]}
